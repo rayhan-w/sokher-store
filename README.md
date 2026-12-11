@@ -1,8 +1,10 @@
 # Sokher Store — Full E-commerce Web Application
 
+**Live demo:** https://sokherstore.vercel.app
+
 A modern, mobile-responsive, full-featured e-commerce platform built with **Next.js (App Router)**, **Tailwind CSS**, **Prisma ORM**, and a **Shared PostgreSQL Backend Database**. Designed for cosmetics & beauty retail with 100% dynamic administration (no hardcoding).
 
-![Sokher Store Design Reference](/images/design-reference.jpg)
+![Sokher Store Design Reference](public/images/design-reference.jpg)
 
 ---
 
